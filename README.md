@@ -20,9 +20,9 @@ The store connects the customer’s shopping journey with the administrator’s 
 - Manage the product catalogue and update order status
 - Upload and retrieve encrypted contract documents
 
-[📂 Project folder](./cldv6212-poe-part-1-Nikhil4Vc-master)
-
 [Watch Demo] https://www.youtube.com/watch?v=JQLaR2i8kK0
+
+[📂 Project folder](./cldv6212-poe-part-1-Nikhil4Vc-master)
 
 ---
 
@@ -37,6 +37,8 @@ Lecturers submit claims with supporting documents and can follow each claim as c
 - Submit claims with supporting documents
 - Review claims through coordinator, manager and HR workflows
 - Filter claim records and export CSV reports
+
+[Watch Demo] https://www.youtube.com/watch?v=Y_8XA2d3myg
 
 [📂 Project folder](./prog6212-poe-part-3-Nikhil4Vc-master)
 
@@ -54,6 +56,8 @@ This Windows desktop chatbot helps users practise everyday online safety. Keywor
 - Test your knowledge with a scored quiz
 - Set reminders and review activity history
 
+[Watch Demo] https://www.youtube.com/watch?v=IKHG2W3HYKo 
+
 [📂 Project folder](./prog6221-poe-Nikhil4Vc-master)
 
 ---
@@ -69,6 +73,8 @@ Budget Tracker helps users see where their money goes and plan for expenses that
 - Categorise expenses and set budget limits
 - Track savings targets and recurring subscriptions
 - Store records in Supabase, with Room available for the local prototype
+
+[Watch Demo] https://youtu.be/aQJe8Ci96Mk
 
 [📂 Project folder](./prog7313-g1-2026-poe-jetech-master)
 
@@ -86,6 +92,8 @@ HustleHub+ connects clients looking for services with freelancers who publish gi
 - Record accepted bookings as transactions and calculate income summaries
 - Verify backend, frontend and browser workflows with 116 automated tests across the team’s test suites
 
+[Watch Demo] https://www.youtube.com/watch?v=AeMAHIQ4aOM
+
 [📂 Project folder](./emkndn-insy7314-2026-insy7314-poe-nikhil4vc-main)
 
 ---
@@ -102,6 +110,8 @@ FamilyLink Live helps families and close friends coordinate everyday journeys. M
 - Exchange private messages and send emergency SOS alerts
 - Manage sign-in and push notifications through Firebase
 
+[Watch Demo] https://youtu.be/Ow5Y94ZI6ms
+
 [📂 Project folder](./emkndn-prog7314-2026-prog7314-poe-mohammedamaang-master)
 
 ---
@@ -117,6 +127,8 @@ Smart-X is an IoT prototype for investigating what happens across a sensor netwo
 - Register sensors and inspect timestamped telemetry
 - Process commands by priority and review command history
 - Trace network routes and simulate offline nodes
+
+Video 1: https://youtu.be/VuuiuGOzA0M Video 2: https://youtu.be/x987nUobs6c
 
 [📂 Project folder](./emkndn-prog7312-g2-2026-prog7312-poe-nikhil4vc-master)
 
