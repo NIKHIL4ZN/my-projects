@@ -21,6 +21,7 @@ The store connects the customer’s shopping journey with the administrator’s 
 - Upload and retrieve encrypted contract documents
 
 [📂 Project folder](./cldv6212-poe-part-1-Nikhil4Vc-master)
+[Watch Demo] https://www.youtube.com/watch?v=JQLaR2i8kK0
 
 ---
 
